@@ -1,5 +1,7 @@
 # Deploy to Heroku: Step By Step
 
+[https://howtonode.org/deploy-blog-to-heroku](Click for Detailed Examples of Each Step)
+
 1. Create a JavaScript File
 2. In your terminal, run `node [filename].js`
 3. Login to Heroku from terminal. Run `heroku login`
