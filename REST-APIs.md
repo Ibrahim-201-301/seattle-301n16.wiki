@@ -1,6 +1,6 @@
 # REST 
-* Stands for : Representational state transfer
-* defines a set of functions which developers can perform requests and receive responses via HTTP protocol such as GET and POST. [(source)](https://www.sitepoint.com/developers-rest-api/)
+Stands for : Representational state transfer
+Defines a set of functions which developers can perform requests and receive responses via HTTP protocol such as GET and POST. [(source)](https://www.sitepoint.com/developers-rest-api/)
 
 An API is RESTful if [(source)](https://www.sitepoint.com/developers-rest-api/): 
 * The client handles the front end the server handles the backend and can both be replaced independently of each other (Client-Server).
