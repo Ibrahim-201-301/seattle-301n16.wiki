@@ -11,10 +11,6 @@
 `SELECT column1, column2, ...
 FROM table1;`
 selects column1, column2, and each row
-<br>
-`SELECT * 
-FROM table1;`
-selects all columns of data
 
 2. Add constraints if necessary
 `SELECT column1
